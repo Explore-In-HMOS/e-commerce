@@ -1,0 +1,5 @@
+{
+  "syscap": [
+    "SystemCapability.AI.SpeechRecognizer"
+  ]
+}

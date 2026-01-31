@@ -1,0 +1,11 @@
+{
+  "name": "features_product",
+  "version": "1.0.0",
+  "description": "Product detail feature module",
+  "main": "Index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "commons_lib": "file:../../commons/commons_lib"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "module": {
+    "name": "features_checkout",
+    "type": "har",
+    "deviceTypes": [
+      "wearable"
+    ]
+  }
+}

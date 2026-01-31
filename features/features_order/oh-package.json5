@@ -1,0 +1,11 @@
+{
+  "name": "features_order",
+  "version": "1.0.0",
+  "description": "Order tracking feature module",
+  "main": "Index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "commons_lib": "file:../../commons/commons_lib"
+  }
+}

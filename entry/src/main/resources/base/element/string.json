@@ -1,0 +1,40 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "ECommerce Smart Wearable Module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "ECommerce Smart Wearable App"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "E-Shop"
+    },
+    {
+      "name": "order_status_widget",
+      "value": "Order Status"
+    },
+    {
+      "name": "order_status_widget_desc",
+      "value": "Track your order status at a glance"
+    },
+    {
+      "name": "quick_action_widget",
+      "value": "Quick Actions"
+    },
+    {
+      "name": "quick_action_widget_desc",
+      "value": "Quick access to Search, Cart, and Orders"
+    },
+    {
+      "name": "flash_sale_widget",
+      "value": "Flash Sale"
+    },
+    {
+      "name": "flash_sale_widget_desc",
+      "value": "Current flash sale with countdown timer"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "commons_lib",
+  "version": "1.0.0",
+  "description": "Common library for ECommerce Smart Wearable App",
+  "main": "Index.ets",
+  "types": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}

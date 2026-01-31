@@ -1,0 +1,11 @@
+{
+  "name": "features_profile",
+  "version": "1.0.0",
+  "description": "Profile/Account feature module",
+  "main": "Index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "commons_lib": "file:../../commons/commons_lib"
+  }
+}

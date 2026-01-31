@@ -1,0 +1,11 @@
+{
+  "module": {
+    "name": "features_auth_test",
+    "type": "feature",
+    "deviceTypes": [
+      "wearable"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false
+  }
+}

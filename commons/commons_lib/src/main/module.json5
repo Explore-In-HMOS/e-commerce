@@ -1,0 +1,9 @@
+{
+  "module": {
+    "name": "commons_lib",
+    "type": "har",
+    "deviceTypes": [
+      "wearable"
+    ]
+  }
+}

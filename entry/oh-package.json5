@@ -1,0 +1,20 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "ECommerce Smart Wearable Entry Module",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "commons_lib": "file:../commons/commons_lib",
+    "features_home": "file:../features/features_home",
+    "features_search": "file:../features/features_search",
+    "features_categories": "file:../features/features_categories",
+    "features_cart": "file:../features/features_cart",
+    "features_profile": "file:../features/features_profile",
+    "features_order": "file:../features/features_order",
+    "features_product": "file:../features/features_product",
+    "features_checkout": "file:../features/features_checkout"
+  }
+}
+

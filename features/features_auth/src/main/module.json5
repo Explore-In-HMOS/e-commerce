@@ -1,0 +1,9 @@
+{
+  "module": {
+    "name": "features_auth",
+    "type": "har",
+    "deviceTypes": [
+      "wearable"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "features_checkout",
+  "version": "1.0.0",
+  "description": "Checkout feature module with one-tap payment",
+  "main": "Index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "commons_lib": "file:../../commons/commons_lib"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "src": [
+    "pages/NavigationContainer",
+    "pages/Index",
+    "pages/gamification/WheelOfFortune"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "module": {
+    "name": "features_profile",
+    "type": "har",
+    "deviceTypes": [
+      "wearable"
+    ]
+  }
+}

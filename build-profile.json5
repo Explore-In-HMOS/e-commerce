@@ -1,0 +1,79 @@
+{
+  "app": {
+    "signingConfigs": [
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.1(21)",
+        "compatibleSdkVersion": "5.1.0(18)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "commons_lib",
+      "srcPath": "./commons/commons_lib"
+    },
+    {
+      "name": "features_auth",
+      "srcPath": "./features/features_auth"
+    },
+    {
+      "name": "features_cart",
+      "srcPath": "./features/features_cart"
+    },
+    {
+      "name": "features_categories",
+      "srcPath": "./features/features_categories"
+    },
+    {
+      "name": "features_checkout",
+      "srcPath": "./features/features_checkout"
+    },
+    {
+      "name": "features_order",
+      "srcPath": "./features/features_order"
+    },
+    {
+      "name": "features_product",
+      "srcPath": "./features/features_product"
+    },
+    {
+      "name": "features_profile",
+      "srcPath": "./features/features_profile"
+    },
+    {
+      "name": "features_search",
+      "srcPath": "./features/features_search"
+    }
+  ]
+}
